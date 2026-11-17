@@ -1,75 +1,48 @@
 {
-  "run_date": "2026-11-10",
-  "window_start": "2026-11-10",
-  "window_end": "2026-12-15",
-  "window_display": "Nov 10 - Dec 15, 2026",
-  "last_updated_display": "Tue, Nov 10, 2026",
+  "run_date": "2026-11-17",
+  "window_start": "2026-11-17",
+  "window_end": "2026-12-22",
+  "window_display": "Nov 17 - Dec 22, 2026",
+  "last_updated_display": "Tue, Nov 17, 2026",
   "changelog": {
-    "since": "Oct 27",
+    "since": "Nov 10",
     "lines": [
       {
         "verb": "+",
-        "text": "WoW: Forever launched Nov 4 and its three raids open Dec 9; the Pouch of Violet Dust Twitch drop ends Nov 12, Invite-A-Friend access ends Nov 11, and November's Sweet Tooth Trading Post (Hot Motocross Bunmover 4600 mount) is live"
+        "text": "WoW: the D&D: World of Warcraft pre-purchase (Black Dragon mount, Gazer pet, Mimic Chest toy and decor) ends Nov 17; the 22nd Anniversary and Legion Timewalking start today; the Midnight Dungeon Event and PvP Brawl: Arathi Blizzard enter the window Dec 22; Forever's Darkmoon Faire is on Wowhead's calendar for Dec 7-14"
       },
       {
         "verb": "+",
-        "text": "Pokemon GO: next season's dates are official (Max Battle Day Dec 5, Community Day Dec 12-13, Geminids Dec 11-16), Clefable Super Mega Raid Day is confirmed for Nov 28 ($4.99 ticket), and the Black Friday Web Store sale runs through Nov 29"
+        "text": "Pokemon GO: Pokemon GO x Duolingo runs Nov 17 - Dec 31 (join Duo's Pokemon Party by Dec 21 for the Timed Research code), LAIC Twitch rewards Nov 20-22 (claim by Dec 4), Raid Day Dec 19 and the Crocs avatar code are new; the Pikachu clog code works through Dec 31, 2027"
       },
       {
         "verb": "+",
-        "text": "Pokopia: Apples to Applin runs Nov 16 - Dec 1 and Expansion Pass Part 2: Dazzling Decorations is dated Dec 9 with the free ver. 3.0.0 update; Aniimo's Nov 12 update adds Aniimo Affinity, Aniimo Dash racing and a Whirlbite reset window through Nov 27"
+        "text": "Pokopia: two free furniture-set Mystery Gifts, CELEBRATE30TH (Nov 12 - Jan 7) and a warm cozy set with a code coming Dec 10 - Feb 4; the current version is 2.0.1"
       },
       {
         "verb": "−",
-        "text": "Ended and dropped: Hallow's End, Halloween Part II, Fall Savings, the Grrgle Twitch drop, the Rexxar pack, Giratina raids and Pumpkaboo's Sweet Surprises; the Forever Collector's Edition listing is gone from the Gear Store"
+        "text": "Ended and dropped: Into the Wild, GO Wild Area: Global, the Moonkin Festival, Arena Skirmish Bonus Event, the Pouch of Violet Dust Twitch drop, Invite-A-Friend launch week, Forever's Elwynn Darkmoon Faire and the TCG 30th Timed Research (claim deadline Nov 20 remains)"
       }
     ]
   },
   "needs_you": [
     {
-      "date": "2026-11-11",
-      "date_display": "Nov 11",
-      "game": "WoW Forever",
-      "action": "Invite-A-Friend launch-week access ends Nov 11 (PST); invited friends need a subscription or Game Time to keep playing from Nov 12",
+      "date": "2026-11-17",
+      "date_display": "Nov 17",
+      "game": "WoW",
+      "action": "Pre-purchase the D&D: World of Warcraft Physical + Digital Bundle on D&D Beyond by Nov 17 to get the Black Dragon mount, Gazer pet, Mimic Chest toy and Mimic Chest Housing decor codes (Retail only, not Forever)",
       "urgent": true,
       "estimate": false,
-      "link": "https://worldofwarcraft.blizzard.com/en-us/news/24301508"
-    },
-    {
-      "date": "2026-11-12",
-      "date_display": "Nov 12",
-      "game": "WoW Forever",
-      "action": "Watch 4 hours of any World of Warcraft Twitch stream with a linked Battle.net account before Nov 12 at 4:30 p.m. PST to claim the Pouch of Violet Dust campfire toy; it only works in Forever and is removed when the Launch Celebration ends in early December",
-      "urgent": true,
-      "estimate": false,
-      "link": "https://worldofwarcraft.blizzard.com/en-us/news/24317678"
-    },
-    {
-      "date": "2026-11-14",
-      "date_display": "Nov 14",
-      "game": "Pokemon GO",
-      "action": "Buy the $11.99 GO Wild Area: Global ticket on the Web Store before the event opens Nov 14 at 10am local if you want the Gigantamax Duraludon Special Research, mighty Latias and Latios on Incense and the Shiny boost",
-      "urgent": false,
-      "estimate": false,
-      "link": "https://pokemongo.com/en/gowildarea/global"
-    },
-    {
-      "date": "2026-11-15",
-      "date_display": "Nov 15",
-      "game": "Pokemon GO",
-      "action": "Claim at least the Tier 1 reward on GO Pass: Into the Wild before rank earning ends Nov 15 at 6pm local to get GO Pass Deluxe: Dynamax Trails free (with early access from Nov 14 at 10am); GO Points are uncapped Nov 14-15",
-      "urgent": false,
-      "estimate": false,
-      "link": "https://pokemongo.com/news/dynamax-trails-eternamax-eternatus-2026"
+      "link": "https://worldofwarcraft.blizzard.com/en-us/news/24316983/last-call-to-pre-purchase-craft-new-adventures-with-dd-world-of-warcraft"
     },
     {
       "date": "2026-11-17",
       "date_display": "Nov 17",
       "game": "Pokemon GO",
       "action": "Claim GO Pass: Into the Wild rewards by Nov 17 at 11:59pm local; the Deluxe Silver Bottle Cap expires Nov 22 at 11:59pm whether or not you claimed it",
-      "urgent": false,
+      "urgent": true,
       "estimate": false,
-      "link": "https://pokemongo.com/news/into-the-wild-2026"
+      "link": "https://pokemongo.com/en/news/into-the-wild-2026"
     },
     {
       "date": "2026-11-20",
@@ -78,31 +51,40 @@
       "action": "Finish and claim the TCG 30th Celebration Timed Research by Nov 20 at 10pm local or its rewards are lost",
       "urgent": false,
       "estimate": false,
-      "link": "https://pokemongo.com/news/tcg-30th-celebration-event"
+      "link": "https://pokemongo.com/en/news/tcg-30th-celebration-event"
     },
     {
       "date": "2026-11-21",
       "date_display": "Nov 21",
       "game": "Pokemon GO",
-      "action": "Evolve Bisharp by Nov 21 at 9pm local for a Kingambit with Kowtow Cleave; until then the evolution only needs one Dark- or Steel-type raid boss defeated with Bisharp as your buddy",
+      "action": "Evolve Bisharp by Nov 21 at 9pm local for a Kingambit with Kowtow Cleave; until then the evolution only needs one Dark- or Steel-type raid boss defeat with Bisharp as your buddy",
       "urgent": false,
       "estimate": false,
-      "link": "https://pokemongo.com/news/communityday-november-2026-pawniard"
+      "link": "https://pokemongo.com/en/news/communityday-november-2026-pawniard"
+    },
+    {
+      "date": "2026-11-22",
+      "date_display": "Nov 22",
+      "game": "Pokemon GO",
+      "action": "Watch 30 minutes of the 2027 LAIC on Twitch (PokemonGO channel Nov 20-21, Pokemon channel Nov 22, ends Nov 22 at 3pm PST) for the Samurott Timed Research, 45 minutes for the LAIC Battle Bundle; claim the research by Dec 4 at 12pm PST",
+      "urgent": false,
+      "estimate": false,
+      "link": "https://pokemongo.com/en/news/latin-america-international-championships-2026"
     },
     {
       "date": "2026-11-25",
       "date_display": "Nov 25",
       "game": "Pokemon GO",
-      "action": "Claim GO Pass: Dynamax Trails rewards (Eternatus encounter or 100 Eternatus Candy) before they expire Nov 25 at 8pm local; rank earning stops Nov 23 at 8pm",
+      "action": "Claim GO Pass: Dynamax Trails rewards (Eternatus encounter and Candy) before they expire Nov 25 at 8pm local; rank earning stops Nov 23 at 8pm",
       "urgent": false,
       "estimate": false,
-      "link": "https://pokemongo.com/news/dynamax-trails-eternamax-eternatus-2026"
+      "link": "https://pokemongo.com/en/news/dynamax-trails-eternamax-eternatus-2026"
     },
     {
       "date": "2026-11-27",
       "date_display": "Nov 27",
       "game": "Aniimo",
-      "action": "Use the limited-time Whirlbite reset before it closes Nov 27 at 4:00 a.m. (UTC-4): it refunds EXP items, Star Up and Capability Awakening materials and Capafruit on Whirlbite obtained before the Nov 12 balance change",
+      "action": "Use the limited-time Whirlbite reset before it closes Nov 27 at 4:00 a.m. (UTC-4): it refunds EXP items, Star Up and Capability Awakening materials and Capafruit on Basic and Prismana Whirlbite raised before the balance change",
       "urgent": false,
       "estimate": false,
       "link": "https://aniimo.com/newslist/detail/100298"
@@ -111,52 +93,52 @@
       "date": "2026-11-27",
       "date_display": "Nov 27",
       "game": "Pokemon GO",
-      "action": "The Seasonal Delights Box (6,095 PokeCoins for 40 Incubators, 40 Super Incubators, 3 Remote Raid Passes, 5 Premium Battle Passes and a Max Particle Pack) leaves the Web Store Nov 27 at 8:00 p.m. PST; double bonus PokeCoins on bundles over $19.99 end Nov 29 at 8:00 p.m. PST",
+      "action": "The Seasonal Delights Box (6,095 PokeCoins for 40 Incubators, 40 Super Incubators, 3 Remote Raid Passes, 5 Premium Battle Passes and a Max Particle Pack, limit 3) leaves the Web Store Nov 27 at 8pm PST; the double bonus PokeCoins on bundles over $19.99 runs through Nov 29 at 8pm PST",
       "urgent": false,
       "estimate": false,
-      "link": "https://pokemongo.com/news/black-friday-2026"
+      "link": "https://pokemongo.com/en/news/black-friday-2026"
     },
     {
       "date": "2026-11-28",
       "date_display": "Nov 28",
       "game": "Pokemon GO",
-      "action": "Buy the $4.99 Clefable Super Mega Raid Day ticket before sales close Nov 28 at 5pm local if you want up to 14 Raid Passes, Rare Candy XL odds and bonus XP and Stardust",
+      "action": "Buy the $4.99 Clefable Super Mega Raid Day ticket before sales close Nov 28 at 5pm local if you want up to 14 Raid Passes, better Rare Candy XL odds and bonus XP and Stardust from Super Mega Raids",
       "urgent": false,
       "estimate": false,
-      "link": "https://pokemongo.com/news/clefable-super-mega-raid-day-2026"
+      "link": "https://pokemongo.com/en/news/clefable-super-mega-raid-day-2026"
     },
     {
       "date": "2026-11-30",
       "date_display": "Nov 30",
       "game": "WoW",
-      "action": "Finish the November Traveler's Log for the Hot Motocross Bunmover 4600 mount and spend or freeze Trader's Tender before the Trading Post rotates to December on Dec 1",
+      "action": "Finish the November Traveler's Log for the Hot Motocross Bunmover 4600 mount and spend or freeze Trader's Tender before the Sweet Tooth Trading Post rotates on Dec 1",
       "urgent": false,
       "estimate": false,
-      "link": "https://worldofwarcraft.blizzard.com/en-us/news/24316094"
+      "link": "https://worldofwarcraft.blizzard.com/en-us/news/24316094/prepare-for-forever-try-midnights-talebound-and-discover-sweet-treats-in-wow-weekly"
     },
     {
       "date": "2026-12-01",
       "date_display": "Dec 1",
       "game": "WoW",
-      "action": "Decide on the Grimtide Decor Pack (21 dyeable nautical decor types for Housing, bought with Hearthsteel) before the pack offer ends Dec 1; items stay available individually",
+      "action": "Decide on the Grimtide Decor Pack (21 dyeable nautical decor types for Housing, bought with Hearthsteel at 100 per $1) before the pack offer ends Dec 1; the Grimtide Estate has no end date",
       "urgent": false,
       "estimate": false,
-      "link": "https://worldofwarcraft.blizzard.com/en-us/news/24303011"
+      "link": "https://worldofwarcraft.blizzard.com/en-us/news/24303011/bring-the-spirit-of-the-sea-home-with-the-new-grimtide-estate-and-grimtide-decor-packs"
     },
     {
       "date": "2026-12-01",
       "date_display": "Dec 1",
       "game": "Pokemon GO",
-      "action": "Rank up GO Pass: November before rank earning stops Dec 1 at 10am local, using the uncapped GO Points Nov 28-29; unlocked rewards expire Dec 3 at 10am, and Twilight Trails and the Mega Catch Cup end Dec 1",
+      "action": "Rank up GO Pass: November before rank earning stops Dec 1 at 10am local, using the uncapped GO Points Nov 28-29; unlocked rewards (Groudon, up to 1,400 PokeCoins) expire Dec 3 at 10am local",
       "urgent": false,
       "estimate": false,
-      "link": "https://pokemongo.com/news/go-pass-november-2026"
+      "link": "https://pokemongo.com/en/news/go-pass-november-2026"
     },
     {
       "date": "2026-12-01",
       "date_display": "Dec 1",
       "game": "Pokopia",
-      "action": "Trade Syrupy Apples for Applin's apple-themed furniture at the Pokemon Center before Apples to Applin ends Dec 1 at 4:59am local",
+      "action": "Trade Syrupy Apples for Applin's apple-themed furniture at the Pokemon Center before Apples to Applin ends Dec 1 at 4:59am (needs ver. 2.0.1 or later)",
       "urgent": false,
       "estimate": false,
       "link": "https://www.pokemon.com/us/news/pokemon-pokopia-expansion-pass-part-2-dazzling-decorations-available-december-9"
@@ -168,16 +150,25 @@
       "action": "Claim GO Pass: Twilight Wishes rewards before they expire Dec 2 at 8pm local; rank earning stops Nov 30 at 8pm",
       "urgent": false,
       "estimate": false,
-      "link": "https://pokemongo.com/news/twilight-wishes-2026"
+      "link": "https://pokemongo.com/en/news/twilight-wishes-2026"
     },
     {
       "date": "2026-12-09",
       "date_display": "Dec 9",
       "game": "Aniimo",
-      "action": "Claim Companion Handbook: Hypnyto, Windchaser's Departure and Aniimo Dash rewards before Dec 9 at 7:59 p.m. (UTC-4), and Night Parade, Tidal Treasures and Fantasy Resonance rewards before Dec 10 at 3:59 a.m.",
+      "action": "Claim Companion Handbook: Hypnyto, Windchaser's Departure (Irisalis), Season Part 2 stamp shop and Aniimo Dash rewards before Dec 9 at 7:59 p.m. (UTC-4); Night Parade, Tidal Treasures, Fantasy Resonance and the Home season end Dec 10 at 3:59 a.m.",
       "urgent": false,
       "estimate": false,
       "link": "https://aniimo.com/newslist/detail/100244"
+    },
+    {
+      "date": "2026-12-21",
+      "date_display": "Dec 21",
+      "game": "Pokemon GO",
+      "action": "Join Duo's Pokemon Party in the Duolingo app by Dec 21 at 11:59pm local; seven lesson days by Dec 29 earn the Web Store code for the Pokemon GO Timed Research, which must be claimed by Dec 31 at 11:59pm local",
+      "urgent": false,
+      "estimate": false,
+      "link": "https://pokemongo.com/en/news/duolingo-2026"
     }
   ],
   "categories": [
@@ -192,9 +183,9 @@
               "state": "active",
               "start": "2026-10-13",
               "end": null,
-              "date_display": "Live Oct 13",
+              "date_display": "Since Oct 13",
               "title": "Midnight 12.1.5: The Promise of Tomorrow",
-              "detail": "The Labyrinth of Kindo'jan, the Kith'ix single-boss raid and Ascendant Venomstones are live; Aqir Invasions leave in 12.1.7, so finish them now.",
+              "detail": "The Labyrinth of Kindo'jan, the Kith'ix single-boss raid and Aqir Invasions are live; Wowhead reports Aqir Invasions leave with 12.1.7, so finish them now.",
               "paid": false,
               "price": null,
               "estimate": false,
@@ -207,9 +198,9 @@
               "state": "active",
               "start": "2026-11-01",
               "end": "2026-11-30",
-              "date_display": "Nov 1-30",
+              "date_display": "Through Nov 30",
               "title": "Trading Post: November's Sweet Tooth stock",
-              "detail": "Fill the Traveler's Log for the Hot Motocross Bunmover 4600 mount and spend or freeze Tender before the Dec 1 rotation.",
+              "detail": "Fill the Traveler's Log for the Hot Motocross Bunmover 4600 mount and spend or freeze Tender before the Dec 1 rotation; Blizzard has not posted December's lineup.",
               "paid": false,
               "price": null,
               "estimate": false,
@@ -224,9 +215,9 @@
               "end": "2026-12-01",
               "date_display": "Through Dec 1",
               "title": "Grimtide Estate and Grimtide Decor Pack",
-              "detail": "The Spirited Grimtide Manse and Foyer plus a 21-piece nautical decor pack for Housing; the pack offer ends Dec 1, paid in Hearthsteel at 100 per $1.",
+              "detail": "The Spirited Grimtide Manse and Foyer plus a 21-piece nautical decor pack for Housing; the pack offer ends Dec 1, paid in Hearthsteel at 100 per $1, Retail only.",
               "paid": true,
-              "price": "Hearthsteel",
+              "price": null,
               "estimate": false,
               "estimate_basis": null,
               "link": "https://worldofwarcraft.blizzard.com/en-us/news/24303011/bring-the-spirit-of-the-sea-home-with-the-new-grimtide-estate-and-grimtide-decor-packs",
@@ -235,78 +226,63 @@
             },
             {
               "state": "active",
+              "start": "2026-11-17",
+              "end": "2026-11-17",
+              "date_display": "Nov 17",
+              "title": "D&D: World of Warcraft pre-purchase last call",
+              "detail": "Pre-purchase the Physical + Digital Bundle on D&D Beyond by Nov 17 for codes for the Black Dragon mount, Gazer pet, Mimic Chest toy and Mimic Chest Housing decor; the Ultimate Bundle saves $29.97 and the book releases Nov 17.",
+              "paid": true,
+              "price": null,
+              "estimate": false,
+              "estimate_basis": null,
+              "link": "https://worldofwarcraft.blizzard.com/en-us/news/24316983/last-call-to-pre-purchase-craft-new-adventures-with-dd-world-of-warcraft",
+              "image_url": "https://bnetcmsus-a.akamaihd.net/cms/blog_header/28/28G6DBLHGOAI1785448076967.png",
+              "image_reliable": true
+            },
+            {
+              "state": "active",
               "start": "2026-10-15",
               "end": null,
-              "date_display": "Redeem by Apr 30, 2027",
+              "date_display": "Since Oct 15",
               "title": "12-Month Subscription bonus items",
-              "detail": "Ashen Dreadglider and Giant Grrloc mounts plus Forever-only tabard, backpack and Azurky pet; a Lunar New Year 6-month bonus lands by Jan 31, 2027.",
+              "detail": "Ashen Dreadglider and Giant Grrloc mounts plus Forever-only tabard, backpack and Azurky pet; redeem by Apr 30, 2027, and the Lunar New Year 6-month bonus lands by Jan 31, 2027.",
               "paid": true,
               "price": null,
               "estimate": false,
               "estimate_basis": null,
               "link": "https://worldofwarcraft.blizzard.com/en-us/news/24310658/unlock-a-year-of-world-of-warcraft-and-get-bonus-treasures",
-              "image_url": "https://bnetcmsus-a.akamaihd.net/cms/blog_header/ui/UI9K0GIEGJPS1791937415682.png",
+              "image_url": "https://bnetcmsus-a.akamaihd.net/cms/blog_header/zk/ZKIRFN1ZM38U1794270453215.png",
               "image_reliable": true
             },
             {
               "state": "active",
-              "start": "2026-11-10",
-              "end": "2026-11-17",
-              "date_display": "Nov 10-17",
-              "title": "Arena Skirmish Bonus Event",
-              "detail": "Queue Arena Skirmishes for bonus Honor and the weekly quest before reset on Nov 17; PvP Brawl: Cooking Impossible runs the same week.",
-              "paid": false,
-              "price": null,
-              "estimate": false,
-              "estimate_basis": null,
-              "link": "https://www.wowhead.com/event=561/arena-skirmish-bonus-event",
-              "image_url": null,
-              "image_reliable": false
-            },
-            {
-              "state": "upcoming",
-              "start": "2026-11-12",
-              "end": "2026-11-13",
-              "date_display": "Nov 12-13",
-              "title": "Moonkin Festival (micro-holiday)",
-              "detail": "Two-day moonkin micro-holiday in Moonglade.",
-              "paid": false,
-              "price": null,
-              "estimate": false,
-              "estimate_basis": null,
-              "link": "https://www.wowhead.com/event=694/moonkin-festival",
-              "image_url": null,
-              "image_reliable": false
-            },
-            {
-              "state": "upcoming",
               "start": "2026-11-17",
               "end": "2026-12-08",
               "date_display": "Nov 17 - Dec 8",
               "title": "WoW's 22nd Anniversary",
-              "detail": "Wowhead's calendar lists the anniversary event from Nov 17 through Dec 8; Blizzard has not posted this year's rewards yet.",
+              "detail": "Wowhead's in-game calendar runs the anniversary event Nov 17 through Dec 8; Blizzard has not posted this year's rewards yet.",
               "paid": false,
               "price": null,
               "estimate": false,
               "estimate_basis": null,
               "link": "https://www.wowhead.com/event=1808/wows-22nd-anniversary",
               "image_url": null,
-              "image_reliable": false
+              "image_reliable": true
             },
             {
-              "state": "upcoming",
+              "state": "active",
               "start": "2026-11-17",
               "end": "2026-11-24",
               "date_display": "Nov 17-24",
               "title": "Legion Timewalking",
-              "detail": "Legion Timewalking dungeons and the weekly quest through reset on Nov 24.",
+              "detail": "Legion Timewalking dungeons and the weekly quest through reset on Nov 24; PvP Brawl: Temple of Hotmogu runs the same week.",
               "paid": false,
               "price": null,
               "estimate": false,
               "estimate_basis": null,
               "link": "https://www.wowhead.com/event=1263/timewalking-dungeon-event",
               "image_url": null,
-              "image_reliable": false
+              "image_reliable": true
             },
             {
               "state": "upcoming",
@@ -321,7 +297,7 @@
               "estimate_basis": null,
               "link": "https://www.wowhead.com/event=404/pilgrims-bounty",
               "image_url": null,
-              "image_reliable": false
+              "image_reliable": true
             },
             {
               "state": "upcoming",
@@ -336,7 +312,7 @@
               "estimate_basis": null,
               "link": "https://www.wowhead.com/event=592/world-quest-bonus-event",
               "image_url": null,
-              "image_reliable": false
+              "image_reliable": true
             },
             {
               "state": "upcoming",
@@ -351,7 +327,7 @@
               "estimate_basis": null,
               "link": "https://www.wowhead.com/event=565/pet-battle-bonus-event",
               "image_url": null,
-              "image_reliable": false
+              "image_reliable": true
             },
             {
               "state": "upcoming",
@@ -366,7 +342,7 @@
               "estimate_basis": null,
               "link": "https://www.wowhead.com/event=479/darkmoon-faire",
               "image_url": null,
-              "image_reliable": false
+              "image_reliable": true
             },
             {
               "state": "upcoming",
@@ -381,7 +357,7 @@
               "estimate_basis": null,
               "link": "https://www.wowhead.com/event=1052/wanderers-festival",
               "image_url": null,
-              "image_reliable": false
+              "image_reliable": true
             },
             {
               "state": "upcoming",
@@ -396,7 +372,7 @@
               "estimate_basis": null,
               "link": "https://www.wowhead.com/event=1669/timewalking-dungeon-event",
               "image_url": null,
-              "image_reliable": false
+              "image_reliable": true
             },
             {
               "state": "upcoming",
@@ -404,14 +380,29 @@
               "end": "2027-01-02",
               "date_display": "Dec 15 - Jan 2",
               "title": "Feast of Winter Veil",
-              "detail": "Greatfather Winter returns to the capitals with holiday quests, the Dec 25 presents and the Delves Bonus Event in the opening week.",
+              "detail": "Greatfather Winter returns to the capitals with holiday quests and the Dec 25 presents; the Delves Bonus Event and PvP Brawl: Deep Six run Dec 15-22.",
               "paid": false,
               "price": null,
               "estimate": false,
               "estimate_basis": null,
               "link": "https://www.wowhead.com/event=141/feast-of-winter-veil",
               "image_url": null,
-              "image_reliable": false
+              "image_reliable": true
+            },
+            {
+              "state": "upcoming",
+              "start": "2026-12-22",
+              "end": "2026-12-29",
+              "date_display": "Dec 22-29",
+              "title": "Midnight Dungeon Event",
+              "detail": "Bonus loot from Midnight dungeons and the weekly quest; PvP Brawl: Arathi Blizzard runs the same week.",
+              "paid": false,
+              "price": null,
+              "estimate": false,
+              "estimate_basis": null,
+              "link": "https://www.wowhead.com/event=1802/midnight-dungeon-event",
+              "image_url": null,
+              "image_reliable": true
             },
             {
               "state": "upcoming",
@@ -419,29 +410,29 @@
               "end": null,
               "date_display": "December 2026 (estimate)",
               "title": "Midnight 12.1.7: Echoes of the Worldcore",
-              "detail": "Return to Dornogal, Talebound and the Turbulent Timeways return are on the PTR; Blizzard has not announced a release date.",
+              "detail": "Return to Dornogal, Talebound and new Trading Post items are on the PTR; Blizzard has not announced a release date.",
               "paid": false,
               "price": null,
               "estimate": true,
-              "estimate_basis": "Blizzard Watch's estimate is Dec 8; Blizzard has not posted a date",
+              "estimate_basis": "Blizzard Watch projects Dec 8; Blizzard has not announced a date",
               "link": "https://blizzardwatch.com/2026/10/15/wow-midnight-patch-12-1-7-release-date/",
               "image_url": null,
-              "image_reliable": false
+              "image_reliable": true
             }
           ],
           "weekly_rhythm": [
-            "Week of Nov 10 (now): Arena Skirmish Bonus Event; PvP Brawl: Cooking Impossible; Moonkin Festival Nov 12-13; no Timewalking this week",
-            "Week of Nov 17: WoW's 22nd Anniversary begins (through Dec 8 on Wowhead's calendar, no Blizzard post yet); Legion Timewalking; PvP Brawl: Temple of Hotmogu; Pilgrim's Bounty from Nov 22",
-            "Week of Nov 24: World Quest Bonus Event; PvP Brawl: Southshore vs. Tarren Mill; Pilgrim's Bounty through Nov 29; the Grimtide Decor Pack offer ends and the Trading Post rotates to December on Dec 1 (Blizzard has not posted December's lineup)",
+            "Week of Nov 17 (now): Legion Timewalking; PvP Brawl: Temple of Hotmogu; WoW's 22nd Anniversary begins (through Dec 8 on Wowhead's calendar, no Blizzard post yet); D&D: World of Warcraft pre-purchase bonus ends Nov 17; Pilgrim's Bounty from Nov 22",
+            "Week of Nov 24: World Quest Bonus Event; PvP Brawl: Southshore vs. Tarren Mill; Pilgrim's Bounty through Nov 29; the Sweet Tooth Trading Post ends Nov 30 and the Grimtide Decor Pack offer ends Dec 1; Blizzard has not posted December's Trading Post (Icy Veins' datamined theme is Bundle Up)",
             "Week of Dec 1: Pet Battle Bonus Event (Wowhead's calendar also lists a Battleground Bonus Event); PvP Brawl: Classic Ashran; Darkmoon Faire Dec 5-12; Wanderer's Festival Dec 7-8",
             "Week of Dec 8: Battle for Azeroth Timewalking; PvP Brawl: Packed House; the anniversary event ends Dec 8",
-            "Dec 15 (window end): Feast of Winter Veil begins (through Jan 2) with the Delves Bonus Event and PvP Brawl: Deep Six",
-            "Shop: the Living Heartsbane Cauldron mount and the Grimtide Estate have no end date; the Grimtide Decor Pack offer runs through Dec 1; Hearthsteel sells at 100 per $1",
-            "12.1.7 Echoes of the Worldcore (Return to Dornogal, Talebound, Turbulent Timeways) is on the PTR with no release date; Blizzard Watch's estimate is Dec 8; Wowhead reports Aqir Invasions are removed in 12.1.7, so run them now for their rewards"
+            "Week of Dec 15: Feast of Winter Veil begins (through Jan 2); Delves Bonus Event; PvP Brawl: Deep Six",
+            "Dec 22 (window end): Midnight Dungeon Event and PvP Brawl: Arathi Blizzard through Dec 29",
+            "Shop: the Living Heartsbane Cauldron mount and the Grimtide Estate have no end date; the Grimtide Decor Pack offer runs through Dec 1; Hearthsteel sells at 100 per $1; Twitch subs to WoW streamers in November unlock Horde and Alliance chat badges (Wowhead)",
+            "12.1.7 Echoes of the Worldcore (Return to Dornogal, Talebound, Brutal Armor sets, new Trading Post items) is on the PTR with no release date; Blizzard Watch's estimate is Dec 8; Season 2 has no announced end and Blizzard's Venomous Abyss retrospective confirms Season 3 design changes without a date"
           ],
           "just_past_window": [
-            "Dec 22-29: Midnight Dungeon Event and PvP Brawl: Arathi Blizzard",
-            "Dec 29 - Jan 5: Timewalking returns (expansion not listed) with PvP Brawl: Gravity Lapse; Fireworks Celebration Dec 31 - Jan 1",
+            "Dec 29 - Jan 5: Timewalking returns (expansion not listed) with PvP Brawl: Gravity Lapse; Fireworks Celebration Dec 31 - Jan 1; Winter Veil runs through Jan 2",
+            "Jan 5-12: PvP Brawl: Deepwind Dunk",
             "12.1.7 has no announced date; if Blizzard Watch's Dec 8 estimate slips, it may land here"
           ]
         },
@@ -453,9 +444,9 @@
               "state": "active",
               "start": "2026-11-04",
               "end": null,
-              "date_display": "Live Nov 4",
+              "date_display": "Since Nov 4",
               "title": "WoW: Forever is live",
-              "detail": "Level 1-60 across the original continents plus Mount Hyjal, Shen'dralas, the Riverglades and Zephras Isle; included with any subscription or Game Time.",
+              "detail": "Level 1-60 across the original continents plus Mount Hyjal, Shen'dralas, the Riverglades and Zephras Isle; included with any subscription or Game Time, with hotfixes landing most weekdays.",
               "paid": false,
               "price": null,
               "estimate": false,
@@ -466,62 +457,47 @@
             },
             {
               "state": "active",
-              "start": "2026-11-04",
-              "end": "2026-11-12",
-              "date_display": "Nov 4-12",
-              "title": "Twitch Drop: Pouch of Violet Dust toy",
-              "detail": "Watch 4 hours of any WoW stream before Nov 12 at 4:30 p.m. PST; the toy doubles camp buffs to 2 hours and vanishes when the Launch Celebration ends in early December.",
-              "paid": false,
-              "price": null,
+              "start": null,
+              "end": "2027-01-11",
+              "date_display": "Collection through Jan 11, 2027",
+              "title": "Upgrade packs: Heroic $29.99, Epic $59.99, Collection $79.99",
+              "detail": "Heroic unlocks the Skyborne race; Epic adds 30 days of Game Time, pets and tabards; the limited-time Warcraft Forever Collection adds Warcraft III: Reforged and Forsaken Kingdom and leaves the shop Jan 11, 2027.",
+              "paid": true,
+              "price": "$29.99 - $79.99",
               "estimate": false,
               "estimate_basis": null,
-              "link": "https://worldofwarcraft.blizzard.com/en-us/news/24317678/set-your-campfire-ablaze-with-the-pouch-of-violet-dust",
-              "image_url": "https://bnetcmsus-a.akamaihd.net/cms/blog_header/xx/XXAWH0HK1QBX1793835768074.png",
+              "link": "https://worldofwarcraft.blizzard.com/en-us/news/24317866/purchase-world-of-warcraft-forever-upgrades-and-begin-your-next-journey-in-azeroth",
+              "image_url": "https://bnetcmsus-a.akamaihd.net/cms/blog_header/us/US61G7YWRORS1789667898380.png",
               "image_reliable": true
             },
             {
               "state": "active",
-              "start": "2026-11-04",
-              "end": "2026-11-11",
-              "date_display": "Nov 4-11",
-              "title": "Invite-A-Friend launch week",
-              "detail": "Friends playing on a Launch Code lose access after Nov 11 (PST) and need a subscription or Game Time to continue.",
+              "start": "2026-11-17",
+              "end": "2026-11-24",
+              "date_display": "Nov 17-24",
+              "title": "Call to Arms: Darkspear Islands",
+              "detail": "Bonus Honor in the new Darkspear Islands battleground this week per Wowhead's Forever calendar; Arathi Basin follows Nov 24 and Warsong Gulch Dec 1.",
               "paid": false,
               "price": null,
               "estimate": false,
               "estimate_basis": null,
-              "link": "https://worldofwarcraft.blizzard.com/en-us/news/24301508/pre-purchase-world-of-warcraft-forever-upgrades-and-begin-your-next-journey-in-azeroth",
+              "link": "https://www.wowhead.com/forever/event=1840/call-to-arms-darkspear-islands",
               "image_url": null,
-              "image_reliable": false
+              "image_reliable": true
             },
             {
-              "state": "active",
-              "start": "2026-11-09",
-              "end": "2026-11-15",
-              "date_display": "Nov 9-15 (estimate)",
-              "title": "Darkmoon Faire in Elwynn Forest",
-              "detail": "Forever's first Faire set up outside Goldshire; Sayge's buffs work in the open world but not in raids.",
+              "state": "upcoming",
+              "start": "2026-12-07",
+              "end": "2026-12-14",
+              "date_display": "Dec 7-14",
+              "title": "Darkmoon Faire (Forever)",
+              "detail": "Wowhead's Forever calendar lists the December Faire Dec 7-14; Blizzard has not posted Forever Faire dates or the location.",
               "paid": false,
               "price": null,
               "estimate": true,
-              "estimate_basis": "Wowhead's report of the in-game calendar (one week from Monday Nov 9); no Blizzard post",
-              "link": "https://www.wowhead.com/forever/news/the-darkmoon-faire-is-coming-to-elwynn-forest-first-in-wow-forever-383802",
+              "estimate_basis": "Wowhead's Forever calendar; no Blizzard post",
+              "link": "https://www.wowhead.com/forever/event=264/darkmoon-faire",
               "image_url": null,
-              "image_reliable": false
-            },
-            {
-              "state": "active",
-              "start": "2026-09-12",
-              "end": "2027-01-11",
-              "date_display": "Collection through Jan 11, 2027",
-              "title": "Upgrade packs: Heroic $29.99, Epic $59.99, Collection $79.99",
-              "detail": "Heroic unlocks the Skyborne race; Epic and the Collection add 30 days of Game Time from Nov 4; the Warcraft Forever Collection (with Forsaken Kingdom) leaves the shop Jan 11, 2027.",
-              "paid": true,
-              "price": "$29.99-$79.99",
-              "estimate": false,
-              "estimate_basis": null,
-              "link": "https://us.shop.battle.net/en-us/product/world-of-warcraft-forever",
-              "image_url": "https://bnetcmsus-a.akamaihd.net/cms/blog_header/4f/4FC5K327AVF01789243118942.png",
               "image_reliable": true
             },
             {
@@ -530,27 +506,43 @@
               "end": null,
               "date_display": "Dec 9",
               "title": "Raids open: Barrow Deeps, Hyjal Summit, Onyxia's Lair",
-              "detail": "Level 60 raids unlock globally Dec 9; Onyxia's Lair needs the Drakefire Amulet attunement, so start the chain now.",
+              "detail": "Level 60 raids unlock Dec 9; Onyxia's Lair needs a first-time entry chain, so start the attunement now.",
               "paid": false,
               "price": null,
               "estimate": false,
               "estimate_basis": null,
               "link": "https://worldofwarcraft.blizzard.com/en-us/news/24315820/world-of-warcraft-forever-now-live",
-              "image_url": "https://bnetcmsus-a.akamaihd.net/cms/blog_thumbnail/i8/I8PRYL2YKVSR1792099058746.png",
+              "image_url": null,
+              "image_reliable": true
+            },
+            {
+              "state": "upcoming",
+              "start": null,
+              "end": null,
+              "date_display": "After launch (no date)",
+              "title": "Hardcore ruleset",
+              "detail": "Blizzard says the Hardcore ruleset arrives sometime after launch and has not posted a date.",
+              "paid": false,
+              "price": null,
+              "estimate": true,
+              "estimate_basis": "Blizzard: sometime after launch; no date posted",
+              "link": "https://worldofwarcraft.blizzard.com/en-us/news/24315820/world-of-warcraft-forever-now-live",
+              "image_url": null,
               "image_reliable": true
             }
           ],
           "weekly_rhythm": [
-            "Rulesets: Normal, PvP, Roleplay and Roleplay-PvP are live as separate ecosystems; Hardcore arrives sometime after launch (Blizzard) or winter 2026 (Wowhead's roadmap); PvP-ruleset character creation on the overpopulated faction gets progressively harder (Nov 10 blue post)",
-            "Tier set pieces come from a quest chain unlocked by tier tokens; dungeon enemy XP was raised 50% on Nov 8; quests give no gold at level 60 by design (Wowhead)",
-            "Raids: Barrow Deeps (10 players), Hyjal Summit (20) and Onyxia's Lair (40) open Dec 9; Blizzard says world buffs do not work in raids",
-            "12-month subscription or 365-day Game Time bonuses include the Forever-only Tabard of Eternal Exploration, Eternal Explorer's Backpack and Azurky pet, redeemable through Apr 30, 2027",
-            "The Collector's Edition page is no longer listed on the Blizzard Gear Store; Blizzard has not said whether Pilgrim's Bounty or Winter Veil run in Forever",
-            "Hotfix posts land most weekdays (Nov 6 and Nov 9 so far); class tuning hit Nov 10 with Hunter and Warlock pet changes"
+            "Call to Arms weekends per Wowhead's Forever calendar: Darkspear Islands Nov 17-24, Arathi Basin Nov 24 - Dec 1, Warsong Gulch Dec 1-8; the Stranglethorn Fishing Extravaganza runs weekly, with more winners per ruleset since Nov 13",
+            "Raids: Barrow Deeps (10 players), Hyjal Summit (20) and Onyxia's Lair (40) open Dec 9; Blizzard's hotfix notes gate Swiftstrike Shot, Swiftfeather Arrow and the Channeler's Ring exchange until raids unlock",
+            "Hotfixes most weekdays: Nov 16 cuts Vampiric Embrace healing to 10% at the next weekly maintenance and gives the Fishing Rack lures for everyone; Nov 13 made trivial-level dungeon mobs give zero XP; Nov 10 added gold rewards to quests level 48 and up",
+            "Rulesets: Normal, PvP, Roleplay and Roleplay-PvP are live; Hardcore arrives sometime after launch (no date); the Battle.net shop warns faction balance can restrict character creation on PvP rulesets",
+            "12-month subscription or 365-day Game Time bonuses include the Forever-only Tabard of Eternal Exploration, Eternal Explorer's Backpack and Azurky pet, redeemable through Apr 30, 2027; a Lunar New Year 6-month bonus lands by Jan 31, 2027",
+            "Blizzard has not said whether Pilgrim's Bounty or Winter Veil run in Forever; Wowhead's Forever calendar lists Winter Veil without dates"
           ],
           "just_past_window": [
-            "Hardcore ruleset: sometime after launch per Blizzard, winter 2026 per Wowhead's roadmap",
-            "Jan 11, 2027: the Warcraft Forever Collection leaves the Battle.net shop"
+            "Jan 4-11: Darkmoon Faire on Wowhead's Forever calendar",
+            "Jan 11, 2027: the Warcraft Forever Collection leaves the Battle.net shop",
+            "Hardcore ruleset: sometime after launch per Blizzard, no date"
           ]
         },
         {
@@ -563,7 +555,7 @@
               "end": "2026-12-01",
               "date_display": "Through Dec 1",
               "title": "Season 24: Twilight Trails",
-              "detail": "The season and its GO Battle League run through Dec 1 at 10am local; the next season is unannounced but its Community Day dates are posted.",
+              "detail": "The season and its GO Battle League run through Dec 1 at 10am local; the next season is unannounced but its Community Day and event dates are posted.",
               "paid": false,
               "price": null,
               "estimate": false,
@@ -576,45 +568,75 @@
               "state": "active",
               "start": "2026-11-03",
               "end": "2026-12-01",
-              "date_display": "Nov 3 - Dec 1",
+              "date_display": "Through Dec 1",
               "title": "GO Pass: November",
-              "detail": "Groudon encounter and 400 PokeCoins free, 1,400 PokeCoins with Deluxe ($7.99, or $9.99 with 10 ranks); rank earning ends Dec 1 at 10am local.",
+              "detail": "Groudon encounter and 400 PokeCoins free, 1,400 PokeCoins with Deluxe ($7.99, or $9.99 with 10 ranks); rank earning ends Dec 1 at 10am local, uncapped GO Points Nov 28-29, rewards expire Dec 3 at 10am.",
               "paid": true,
               "price": "$7.99 Deluxe",
               "estimate": false,
               "estimate_basis": null,
-              "link": "https://pokemongo.com/news/go-pass-november-2026",
+              "link": "https://pokemongo.com/en/news/go-pass-november-2026",
               "image_url": "https://lh3.googleusercontent.com/2H2wVXVBCkoOjc8Swmtz67KAxNbWQMwkqSezJmyAOFnzlfervIkFR-rJJ6nZfqWtZmG4eXJwD7-Is2-TdjJXH2q2nAPFAk8lj7Lz_5TWtTYo",
               "image_reliable": true
             },
             {
               "state": "active",
-              "start": "2026-11-09",
-              "end": "2026-11-15",
-              "date_display": "Nov 9-15",
-              "title": "Into the Wild and GO Pass: Into the Wild",
-              "detail": "Event runs Nov 9-13 with Dynamax Regidrago and Crowned Zacian and Zamazenta raids; the GO Pass (Dynamax Meltan, $14.99 Deluxe) earns through Nov 15 at 6pm local.",
+              "start": "2026-11-16",
+              "end": "2026-11-23",
+              "date_display": "Nov 16-23",
+              "title": "Dynamax Trails and GO Pass: Dynamax Trails",
+              "detail": "Every past Dynamax Pokemon returns to Max Battles through Nov 23 at 8pm local; the GO Pass delivers an Eternatus encounter (Deluxe $4.99) and its rewards expire Nov 25 at 8pm.",
               "paid": true,
-              "price": "$14.99 Deluxe",
+              "price": "$4.99 Deluxe",
               "estimate": false,
               "estimate_basis": null,
-              "link": "https://pokemongo.com/news/into-the-wild-2026",
-              "image_url": "https://lh3.googleusercontent.com/xQzYXbxguNWaaSXG5thVM5x44Luvbb5Pi8rPlYSPIV6kePCzoS_5NWzlM0yzNGIVs1NzhXIPLcg2HKS0iuizGsHZUvSS_ZcemC5-i4My5yA",
+              "link": "https://pokemongo.com/en/news/dynamax-trails-eternamax-eternatus-2026",
+              "image_url": "https://lh3.googleusercontent.com/1ZxNwH9PkuqgUPjvwhCrCNSTSDktinzgCcLJEkm4tu41LlE_7OdyfM4GkR9qd9atoN_Tairx5bQ6IxBBOULlCO29cCM4qTuvsE4dm-RFup0",
               "image_reliable": true
             },
             {
               "state": "active",
               "start": "2026-11-08",
               "end": "2026-11-29",
-              "date_display": "Nov 8-29",
+              "date_display": "Through Nov 29",
               "title": "Black Friday Web Store sale",
-              "detail": "Double bonus PokeCoins on bundles over $19.99 until Nov 29 at 8:00 p.m. PST; the 6,095-coin Seasonal Delights Box leaves Nov 27 at 8:00 p.m. PST.",
+              "detail": "Double bonus PokeCoins (up to 2,000) on bundles over $19.99 until Nov 29 at 8:00 p.m. PST; the 6,095-coin Seasonal Delights Box leaves Nov 27 at 8:00 p.m. PST.",
               "paid": true,
               "price": null,
               "estimate": false,
               "estimate_basis": null,
-              "link": "https://pokemongo.com/news/black-friday-2026",
+              "link": "https://pokemongo.com/en/news/black-friday-2026",
               "image_url": "https://lh3.googleusercontent.com/NAgNHh2yS0hBl_CRKM8tmWSD6WkaViAT1xUlfbSZHj3AjZ5O-ZFxfyvffWy77MEIj5Z7w8LeOakudjcT1MZrIizXBDPffSfvFA-4z0P_dA",
+              "image_reliable": true
+            },
+            {
+              "state": "active",
+              "start": "2026-11-14",
+              "end": "2026-11-19",
+              "date_display": "Through Nov 19",
+              "title": "Minior Showers: Leonids",
+              "detail": "Shooting-star skies and boosted Minior spawns 5pm-9pm local each day through Nov 19 at 11:59pm; the next shower is the Geminids Dec 11-16.",
+              "paid": false,
+              "price": null,
+              "estimate": false,
+              "estimate_basis": null,
+              "link": "https://pokemongo.com/en/news/minior-meteor-showers-2026",
+              "image_url": "https://lh3.googleusercontent.com/u0gcBk4WxvszF4cKKAseYnVDOT8ombVKElMwM2f8545aa98EHjJADmhiyJ6EGXDRhLSlJn6SE4ESV6WVVRLfuQUTIM5Hx7wsKN80mLYxW4rt",
+              "image_reliable": true
+            },
+            {
+              "state": "active",
+              "start": "2026-11-17",
+              "end": "2026-12-31",
+              "date_display": "Nov 17 - Dec 31",
+              "title": "Pokemon GO x Duolingo",
+              "detail": "Join Duo's Pokemon Party in Duolingo (from Nov 17 at 10am JST, join by Dec 21) and finish one lesson a day for seven days to earn a Web Store code for Timed Research with Pikachu, Meowth, Chatot and Lucario; claim by Dec 31 at 11:59pm local.",
+              "paid": false,
+              "price": null,
+              "estimate": false,
+              "estimate_basis": null,
+              "link": "https://pokemongo.com/en/news/duolingo-2026",
+              "image_url": "https://lh3.googleusercontent.com/-_Ix4OwH-le4xoPjgtOle-FoWhXXjNx-NoMqZN2uQ5Xuu7X5JW2n4r3CLLCoH78dwKdWS9QCXnAJXFS3AVaq7GPly9sgUZrWlAXSdkWB7A",
               "image_reliable": true
             },
             {
@@ -623,58 +645,28 @@
               "end": "2027-01-15",
               "date_display": "Through Jan 15",
               "title": "adidas | Pokemon Timed Research",
-              "detail": "Free Timed Research with avatar items runs through Jan 15 at 8pm local.",
+              "detail": "Free Timed Research with avatar items and a Lucario encounter; obtain it by Jan 15 at 8pm local and finish by Feb 13.",
               "paid": false,
               "price": null,
               "estimate": false,
               "estimate_basis": null,
               "link": "https://leekduck.com/events/pokemon-x-adidas-2026/",
               "image_url": null,
-              "image_reliable": false
-            },
-            {
-              "state": "upcoming",
-              "start": "2026-11-14",
-              "end": "2026-11-15",
-              "date_display": "Nov 14-15",
-              "title": "Pokemon GO Wild Area 2026: Global",
-              "detail": "10am-6pm local: Gigantamax Duraludon debuts, Dynamax Dialga (Sat) and Palkia (Sun), Zekrom, Reshiram and both Kyurem fusions in raids; the $11.99 ticket adds Special Research and mighty Latias and Latios.",
-              "paid": true,
-              "price": "$11.99",
-              "estimate": false,
-              "estimate_basis": null,
-              "link": "https://pokemongo.com/en/gowildarea/global",
-              "image_url": "https://lh3.googleusercontent.com/YUIF2HkGZlw3tWumDXClx0cVYphD-ugVYTs5VBU5-ccb5o-1UWVTy8NYqJboA-fVPrmtncsb7Ql_6eebA8I-YyxFtIHO2yIiMwmb5qlg3JA",
               "image_reliable": true
             },
             {
               "state": "upcoming",
-              "start": "2026-11-14",
-              "end": "2026-11-19",
-              "date_display": "Nov 14-19",
-              "title": "Minior Showers: Leonids",
-              "detail": "A new Minior core color debuts; shooting-star skies and boosted Minior spawns 5pm-9pm local each day through Nov 19 at 11:59pm.",
+              "start": "2026-11-20",
+              "end": "2026-11-22",
+              "date_display": "Nov 20-22",
+              "title": "2027 LAIC Twitch rewards",
+              "detail": "Watch 30 minutes (Samurott Timed Research) or 45 minutes (LAIC Battle Bundle with an Elite Charged TM) between Nov 20 at 4am and Nov 22 at 3pm PST; claim the research by Dec 4 at 12pm PST.",
               "paid": false,
               "price": null,
               "estimate": false,
               "estimate_basis": null,
-              "link": "https://pokemongo.com/news/minior-meteor-showers-2026",
-              "image_url": "https://lh3.googleusercontent.com/u0gcBk4WxvszF4cKKAseYnVDOT8ombVKElMwM2f8545aa98EHjJADmhiyJ6EGXDRhLSlJn6SE4ESV6WVVRLfuQUTIM5Hx7wsKN80mLYxW4rt",
-              "image_reliable": true
-            },
-            {
-              "state": "upcoming",
-              "start": "2026-11-16",
-              "end": "2026-11-23",
-              "date_display": "Nov 16-23",
-              "title": "Dynamax Trails and GO Pass: Dynamax Trails",
-              "detail": "Every past Dynamax Pokemon returns to Max Battles; the GO Pass delivers an Eternatus encounter (Deluxe $4.99, free for Into the Wild Tier 1 claimers) and its rewards expire Nov 25 at 8pm local.",
-              "paid": true,
-              "price": "$4.99 Deluxe",
-              "estimate": false,
-              "estimate_basis": null,
-              "link": "https://pokemongo.com/news/dynamax-trails-eternamax-eternatus-2026",
-              "image_url": "https://lh3.googleusercontent.com/1ZxNwH9PkuqgUPjvwhCrCNSTSDktinzgCcLJEkm4tu41LlE_7OdyfM4GkR9qd9atoN_Tairx5bQ6IxBBOULlCO29cCM4qTuvsE4dm-RFup0",
+              "link": "https://pokemongo.com/en/news/latin-america-international-championships-2026",
+              "image_url": "https://lh3.googleusercontent.com/q_9c5jG9s9HK5O0JnTVPuWyuHeIrzhcVolUwcI5SONJj93NVtYL0YdRyO-WVpW2vWOPF6lhxYiwRPRUu2HjYjU7zvi7WP_hq7k0UJnz9LlE",
               "image_reliable": true
             },
             {
@@ -683,14 +675,14 @@
               "end": "2026-11-21",
               "date_display": "Nov 21, 11am-2pm",
               "title": "Eternamax Eternatus returns",
-              "detail": "Eternamax Eternatus takes over most Power Spots for Candy and Candy XL (no catch); 8x Max Particles, a 2,400 MP cap and a 30 Remote Raid limit from Nov 20 at 1pm PST.",
+              "detail": "Eternamax Eternatus takes over Power Spots for Candy and Candy XL; 8x Max Particles, a 2,400 MP cap and a 30 Remote Raid limit from Nov 20 at 1pm to Nov 21 at 6pm PST.",
               "paid": false,
               "price": null,
               "estimate": false,
               "estimate_basis": null,
-              "link": "https://pokemongo.com/news/dynamax-trails-eternamax-eternatus-2026",
+              "link": "https://pokemongo.com/en/news/dynamax-trails-eternamax-eternatus-2026",
               "image_url": null,
-              "image_reliable": false
+              "image_reliable": true
             },
             {
               "state": "upcoming",
@@ -703,7 +695,7 @@
               "price": "$1.99 research",
               "estimate": false,
               "estimate_basis": null,
-              "link": "https://pokemongo.com/news/communityday-november-2026-pawniard",
+              "link": "https://pokemongo.com/en/news/communityday-november-2026-pawniard",
               "image_url": "https://lh3.googleusercontent.com/t5O4uk87m4uBdjNiiMgMq9nKNOkWyt3lNxwPc4dEqi8nL2ORXDgmO91Dc8orIGjysTupi4Jfr9F1FQq5jp36L68z7XZlddd8Kq-CSJQJEVfk",
               "image_reliable": true
             },
@@ -713,12 +705,12 @@
               "end": "2026-11-30",
               "date_display": "Nov 24-30",
               "title": "Twilight Wishes and GO Pass: Twilight Wishes",
-              "detail": "Season finale with Shiny-boosted Staryu and Elgyem, crowned Pikachu and scarfed Espeon and Umbreon raids; GO Pass Deluxe $4.99 ($6.99 with 6 ranks), rewards expire Dec 2 at 8pm local.",
+              "detail": "Season finale with Shiny-boosted Staryu and Elgyem, crowned Pikachu and scarfed Espeon and Umbreon raids; GO Pass Deluxe $4.99 ($6.99 with 6 ranks), rank earning ends Nov 30 at 8pm, rewards expire Dec 2 at 8pm local.",
               "paid": true,
               "price": "$4.99 Deluxe",
               "estimate": false,
               "estimate_basis": null,
-              "link": "https://pokemongo.com/news/twilight-wishes-2026",
+              "link": "https://pokemongo.com/en/news/twilight-wishes-2026",
               "image_url": "https://lh3.googleusercontent.com/QxxG8OuE7h3fbqs39VkblfGBEWLmKczyjUEUrT4n5Z_AfRby2zhQNC94Ty6XAkKtOJOPWp2c3F5LhCTI5F0kxatEGgqG11a-HLEPpSI0nHkC",
               "image_reliable": true
             },
@@ -728,13 +720,28 @@
               "end": "2026-11-28",
               "date_display": "Nov 28, 2-5pm",
               "title": "Clefable Super Mega Raid Day",
-              "detail": "Mega Clefable debuts with Super Max level and Moonblast+; up to 6 free Raid Passes, Remote Raid limit 20 from Nov 27 at 5pm PST, $4.99 ticket sold until Nov 28 at 5pm local.",
+              "detail": "Mega Clefable debuts with Super Max level and Moonblast+; up to 6 free Raid Passes, Remote Raid limit 20 from Nov 27 at 5pm PST, $4.99 ticket on sale until 5pm local.",
               "paid": true,
-              "price": "$4.99",
+              "price": "$4.99 ticket",
               "estimate": false,
               "estimate_basis": null,
-              "link": "https://pokemongo.com/news/clefable-super-mega-raid-day-2026",
+              "link": "https://pokemongo.com/en/news/clefable-super-mega-raid-day-2026",
               "image_url": "https://lh3.googleusercontent.com/HyFWaQMZqtZNT3Sb3uFeHyWMBFI8bB_4hNQ2NLrpfBGrH1YijjIr1n0ZNC0YlNAZHPpfiWTq0zzgT9MRUFzlMoEjN4ENEm0AlnuJFZRA9CQ",
+              "image_reliable": true
+            },
+            {
+              "state": "upcoming",
+              "start": "2026-12-01",
+              "end": null,
+              "date_display": "Dec 1",
+              "title": "Next season begins (unannounced)",
+              "detail": "Twilight Trails ends Dec 1 at 10am local and the GO Battle League resets; Niantic has not named the next season or posted December raid bosses.",
+              "paid": false,
+              "price": null,
+              "estimate": true,
+              "estimate_basis": "Twilight Trails ends Dec 1 at 10am local; next season not announced",
+              "link": "https://pokemongo.com/en/seasons",
+              "image_url": null,
               "image_reliable": true
             },
             {
@@ -743,14 +750,14 @@
               "end": "2026-12-05",
               "date_display": "Dec 5, 2-5pm",
               "title": "Max Battle Day",
-              "detail": "Dated in Niantic's save-the-date post; the featured Pokemon and ticket are not announced yet.",
+              "detail": "Dated in Niantic's save-the-date post and on Leek Duck for 2-5pm local; the featured Pokemon and ticket are not announced yet.",
               "paid": false,
               "price": null,
               "estimate": false,
               "estimate_basis": null,
-              "link": "https://pokemongo.com/news/save-the-date-s25",
-              "image_url": null,
-              "image_reliable": false
+              "link": "https://pokemongo.com/en/news/save-the-date-s25",
+              "image_url": "https://lh3.googleusercontent.com/GMESDlJRw5GMsmroW_oK6TLXA4OerLjNY43b0JkjCoSXrez97CwCflnTBTh-uzMhJZYQvQbtA8nK8YPEknYHu0tearwDyBVUoi8",
+              "image_reliable": true
             },
             {
               "state": "upcoming",
@@ -758,65 +765,96 @@
               "end": "2026-12-16",
               "date_display": "Dec 11-16",
               "title": "Minior Showers: Geminids",
-              "detail": "One Minior core debuts in the Northern Hemisphere and another in the Southern; starts Dec 11 at 5pm local.",
+              "detail": "One Minior core color debuts in the Northern Hemisphere and another in the Southern; shooting stars 5pm-9pm local each day from Dec 11 at 5pm to Dec 16 at 11:59pm.",
               "paid": false,
               "price": null,
               "estimate": false,
               "estimate_basis": null,
-              "link": "https://pokemongo.com/news/minior-meteor-showers-2026",
+              "link": "https://pokemongo.com/en/news/minior-meteor-showers-2026",
               "image_url": null,
-              "image_reliable": false
+              "image_reliable": true
             },
             {
               "state": "upcoming",
               "start": "2026-12-12",
               "end": "2026-12-13",
-              "date_display": "Dec 12-13",
+              "date_display": "Dec 12-13, 2-5pm",
               "title": "December Community Day",
               "detail": "Two-day year-end Community Day, 2-5pm local each day per Niantic's save-the-date post; the lineup is not posted yet.",
               "paid": false,
               "price": null,
               "estimate": false,
               "estimate_basis": null,
-              "link": "https://pokemongo.com/news/save-the-date-s25",
+              "link": "https://pokemongo.com/en/news/save-the-date-s25",
               "image_url": null,
-              "image_reliable": false
+              "image_reliable": true
+            },
+            {
+              "state": "upcoming",
+              "start": "2026-12-19",
+              "end": "2026-12-19",
+              "date_display": "Dec 19, 2-5pm",
+              "title": "Raid Day",
+              "detail": "Dated in Niantic's save-the-date post and on Leek Duck for 2-5pm local; the raid boss is not announced yet.",
+              "paid": false,
+              "price": null,
+              "estimate": false,
+              "estimate_basis": null,
+              "link": "https://pokemongo.com/en/news/save-the-date-s25",
+              "image_url": null,
+              "image_reliable": true
             }
           ],
           "weekly_rhythm": [
-            "Spotlight Hour is Thursdays 6-7pm local; Raid Hour is Wednesdays 6-7pm local; Max Monday Max Battles run 6am-9pm local; Daily Discoveries are paused Nov 9-15",
-            "Spotlight Hours: none Nov 12 (GO Hub); Grookey, Scorbunny and Sobble Nov 19 (2x catch Candy); Noibat Nov 26 (2x catch Candy); Dec 3 and Dec 10 not posted",
-            "Max Mondays: Into the Wild hours 6-7pm on Nov 11 Registeel, Nov 12 Regidrago, Nov 13 Latias and Latios; Dynamax Dialga Nov 14 and Palkia Nov 15 at Wild Area Global; Nov 16 TBA; Espurr Nov 23; Cryogonal Nov 30",
-            "5-star raids: Crowned Zacian and Zamazenta Nov 9-13 (Zamazenta Raid Hour Nov 10); Zekrom and White Kyurem Nov 14, Reshiram and Black Kyurem Nov 15; Cresselia and Darkrai Nov 16-24 (Raid Hour Nov 18); Deoxys in all four formes Nov 25 - Dec 1 (Raid Hour Nov 25); December bosses not posted",
-            "Mega Raids: none listed Nov 9-15; Banette Nov 16-24; Metagross Nov 25 - Dec 1 plus Beedrill, Houndoom, Sableye and Manectric during Twilight Wishes; weekend Shadow Raids: Shadow Tornadus Nov 16 - Dec 1",
-            "GO Battle League (rotates Tuesdays 1pm PST): Great, Ultra Mega and 2026 GO LAIC Cup Nov 10-17; Ultra, Master Mega and LAIC Cup Nov 17-24; Master and Mega Catch Cup (Great League edition, Twilight Trails catches only) Nov 24 - Dec 1; the season and rank reset land Dec 1",
-            "Remote Raid limit: 30 Nov 9-13, unlimited Nov 14-15, 30 from Nov 20 at 1pm to Nov 21 at 6pm PST, 20 from Nov 27 at 5pm to Nov 28 at 8pm PST; Shiny Meltan from the Mystery Box and Shiny Gimmighoul from Coin Bags through Nov 15 at 6pm local",
-            "Clefable Global Challenge runs Nov 27 at 5pm to Nov 28 at 8pm PST and boosts Mega Clefable from Nov 30 to Dec 13; next season's Community Days are Dec 12-13, Jan 2 (Classic), Jan 16 and Feb 6, with a Raid Day Dec 19 and Hatch Day Dec 26",
-            "Non-US: Pokemon Night Out at The O2 (London) Nov 10 for attendees; Wild Area Sendai and Mexico City ended Nov 8; Pokemon GO Tour: Alola is Feb 19-21 (Los Angeles, Kaohsiung) and Feb 27-28 (global) 2027"
+            "Spotlight Hour is Thursdays 6-7pm local: Grookey, Scorbunny and Sobble Nov 19 (2x catch Candy); Noibat Nov 26 (2x catch Candy); December hours not posted. Raid Hour is Wednesdays 6-7pm: Cresselia and Darkrai Nov 18; Deoxys Nov 25",
+            "5-star raids: Cresselia and Darkrai through Nov 24 at 10pm; Deoxys in all four formes Nov 25 - Dec 1; Mega Banette through Nov 24, Mega Metagross Nov 25 - Dec 1 plus Beedrill, Houndoom, Sableye and Manectric during Twilight Wishes; Shadow Tornadus in weekend Shadow Raids through Dec 1; December bosses not posted",
+            "Max Mondays 6am-9pm local: Espurr Nov 23, Cryogonal Nov 30; Eternamax Eternatus Max Battles Nov 21 11am-2pm with 8x Max Particles and a 2,400 MP cap",
+            "GO Battle League (rotates Tuesdays 1pm PST): Ultra, Master League Mega Edition and 2026 GO LAIC Cup Nov 17-24; Master League and Mega Catch Cup: Great League Edition (Twilight Trails catches only, Megas allowed) Nov 24 - Dec 1; season and rank reset Dec 1",
+            "Remote Raid limit: 30 from Nov 20 at 1pm to Nov 21 at 6pm PST; 20 from Nov 27 at 5pm to Nov 28 at 8pm PST; the Clefable Global Challenge (Nov 27 5pm - Nov 28 8pm PST) boosts Mega Clefable's Moonblast+ from Nov 30 to Dec 13",
+            "GO Pass: Into the Wild rewards must be claimed by Nov 17 at 11:59pm local and its Deluxe Silver Bottle Cap expires Nov 22; GO Pass: November has uncapped GO Points Nov 28-29; a December GO Pass is not posted",
+            "Codes: POKEMONGOxCROCSxELECTRIFYING on the Web Store gives the Pikachu Classic Clog avatar item (redeemable through Dec 31, 2027); Gengar and Jigglypuff clog codes come with the matching Crocs; the Duolingo Timed Research code also redeems on the Web Store",
+            "Next season's dated events: Max Battle Day Dec 5, Community Day Dec 12-13 (2-5pm each day), Raid Day Dec 19, Hatch Day Dec 26 (11am-5pm), Community Day Classic Jan 2, Super Mega Raid Day Jan 9; features not announced",
+            "Non-US: Pokemon GO Tour: Alola is Feb 19-21, 2027 in Los Angeles and Kaohsiung with a global event Feb 27-28; tickets go on sale next season (no date)"
           ],
           "just_past_window": [
-            "Dec 19: Raid Day (2-5pm local, Pokemon not announced); Dec 26: Hatch Day",
-            "Dec 1 starts an unannounced new season; Niantic has posted only its Community Day and event dates so far"
+            "Dec 26: Hatch Day 11am-5pm local (Pokemon not announced)",
+            "Dec 29: Duo's Pokemon Party quest ends; Dec 31 at 11:59pm local: Duolingo Timed Research claim deadline",
+            "Jan 2: January Community Day Classic 2-5pm local; Dec 1 starts an unannounced new season"
           ]
         },
         {
           "game": "Pokopia",
           "typical_lead_time": "The Pokemon Company announces events about two weeks ahead on pokemon.com; Expansion Pass parts are dated about a month out.",
-          "current_version": "2.0.0",
+          "current_version": "2.0.1",
           "timeline": [
             {
-              "state": "upcoming",
+              "state": "active",
               "start": "2026-11-16",
               "end": "2026-12-01",
-              "date_display": "Nov 16 - Dec 1",
+              "date_display": "Through Dec 1",
               "title": "Apples to Applin",
-              "detail": "Applin asks for Syrupy Apples from Dream Island trees; trade them at the Pokemon Center for apple-themed furniture that draws Flapple, Appletun, Dipplin and Hydrapple; needs software 2.0.1 or later.",
+              "detail": "Collect Syrupy Apples for Applin and trade them at the Pokemon Center for apple-themed furniture that draws Flapple, Appletun, Dipplin and Hydrapple; ends Dec 1 at 4:59am and needs ver. 2.0.1 or later.",
               "paid": false,
               "price": null,
               "estimate": false,
               "estimate_basis": null,
               "link": "https://www.pokemon.com/us/news/pokemon-pokopia-expansion-pass-part-2-dazzling-decorations-available-december-9",
-              "image_url": "https://mcdn.pokemon.com/image/upload/c_limit,w_1920/f_auto/v1/live/pcom-cms/static-assets/cms3/us/img/video-games/tiles/pokemon-pokopia/2026/11/04/inline/11.png",
+              "image_url": "https://mcdn.pokemon.com/pokemon-prod/image/upload/c_limit,w_1920/f_auto/v1/live/pcom-cms/static-assets/cms3/us/img/video-games/tiles/pokemon-pokopia/2026/11/04/pokemon-pokopia-169-en.png",
+              "image_reliable": true
+            },
+            {
+              "state": "active",
+              "start": "2026-11-12",
+              "end": "2027-01-07",
+              "date_display": "Through Jan 7, 2027",
+              "title": "Mystery Gift code: CELEBRATE30TH furniture set",
+              "detail": "Enter CELEBRATE30TH at any Pokemon Center PC (Get Items, Mystery Gifts, Get with Code/Password) for an antique chest, cute bed, cute dresser, stylish stool, lace rug and tea set; free, through Jan 7, 2027.",
+              "paid": false,
+              "price": null,
+              "estimate": false,
+              "estimate_basis": null,
+              "link": "https://www.pokemon.com/us/news/get-stylish-and-cozy-furniture-sets-as-pokemon-pokopia-mystery-gifts",
+              "image_url": "https://mcdn.pokemon.com/pokemon-prod/image/upload/c_limit,w_1920/f_auto/v1/live/pcom-cms/static-assets/cms3/us/img/video-games/tiles/pokemon-pokopia/2026/11/12/pokemon-pokopia-169.png",
               "image_reliable": true
             },
             {
@@ -825,13 +863,28 @@
               "end": null,
               "date_display": "Dec 9",
               "title": "Expansion Pass Part 2: Dazzling Decorations",
-              "detail": "Accessories for Ditto and its neighbors, new furniture and Pokemon, no new town; needs the free ver. 3.0.0 update and the Withered Wasteland requests through Drifloon's Find a doll!",
+              "detail": "Accessories for Ditto and its neighbors, new furniture and Pokemon, no new town; needs the free ver. 3.0.0 update plus the Withered Wasteland requests \"Raise the environment level!\", \"Rebuild the Pokemon Center!\" and Drifloon's \"Find a doll!\".",
               "paid": true,
               "price": "$34.99 Expansion Pass",
               "estimate": false,
               "estimate_basis": null,
-              "link": "https://www.pokemon.com/us/news/pokemon-pokopia-expansion-pass-part-2-dazzling-decorations-available-december-9",
-              "image_url": "https://mcdn.pokemon.com/image/upload/c_limit,w_1920/f_auto/v1/live/pcom-cms/static-assets/cms3/us/img/video-games/tiles/pokemon-pokopia/2026/11/04/inline/01.jpg",
+              "link": "https://pokopia.pokemon.com/en-us/expansion/",
+              "image_url": "https://mcdn.pokemon.com/pokemon-prod/image/upload/c_limit,w_1920/f_auto/v1/live/pcom-cms/static-assets/cms3/us/img/video-games/tiles/pokemon-pokopia/2026/11/04/pokemon-pokopia-169-en.png",
+              "image_reliable": true
+            },
+            {
+              "state": "upcoming",
+              "start": "2026-12-10",
+              "end": "2027-02-04",
+              "date_display": "Dec 10 - Feb 4",
+              "title": "Mystery Gift: warm cozy furniture set",
+              "detail": "A second free code (not yet published) for an antique chair, chest and table, humidifier, stone fireplace and 10 stained-glass windows, claimable Dec 10 through Feb 4, 2027.",
+              "paid": false,
+              "price": null,
+              "estimate": false,
+              "estimate_basis": null,
+              "link": "https://www.pokemon.com/us/news/get-stylish-and-cozy-furniture-sets-as-pokemon-pokopia-mystery-gifts",
+              "image_url": null,
               "image_reliable": true
             },
             {
@@ -847,16 +900,17 @@
               "estimate_basis": null,
               "link": "https://www.serebii.net/pokemonpokopia/internetevents.shtml",
               "image_url": null,
-              "image_reliable": false
+              "image_reliable": true
             }
           ],
           "weekly_rhythm": [
-            "Version 2.0.0 (Aug 5) is the newest build on Serebii's patch list; The Pokemon Company says Apples to Applin needs 2.0.1 or later, so expect that patch before Nov 16, and the free 3.0.0 update arrives with Part 2 on Dec 9",
-            "Apples to Applin runs Nov 16 at 5:00am to Dec 1 at 4:59am local and is open to all players; the event shop sits at the Pokemon Center counter",
-            "No Mystery Gift codes are active for US players; the Ditto Rug internet gift is the only live distribution; the Expansion Pass Pokemetal ingots code is emailed on purchases through Aug 31, 2027 and valid through Sep 30, 2027",
-            "Expansion Pass ($34.99 for all three parts): Part 1 Bubbly Basin is out, Part 2 Dazzling Decorations lands Dec 9, Part 3 with a new town is dated 2027"
+            "Version 2.0.1 (Sep 8) is current: The Pokemon Company requires it for Apples to Applin; the free ver. 3.0.0 update arrives with Part 2 on Dec 9 and is required for the DLC",
+            "Apples to Applin runs Nov 16 at 5:00am to Dec 1 at 4:59am, is open to all players and sits at the Pokemon Center counter; Serebii lists no other event after it",
+            "Codes: CELEBRATE30TH (Nov 12 - Jan 7, region free per Serebii) at any Pokemon Center PC; the warm cozy set code for Dec 10 - Feb 4 is not published yet; the Ditto Rug internet gift runs through Jan 31; the Expansion Pass ingot code is emailed on purchases through Aug 31, 2027 and valid through Sep 30, 2027",
+            "Expansion Pass ($34.99 for all three parts, not sold separately): Part 1 Bubbly Basin is out, Part 2 Dazzling Decorations lands Dec 9 with no new town, Part 3 with a new town is dated 2027"
           ],
           "just_past_window": [
+            "Jan 7, 2027: CELEBRATE30TH furniture set code expires",
             "No event is announced after Dec 1; Part 3 of the Expansion Pass (new town) is dated 2027"
           ]
         },
@@ -865,25 +919,10 @@
           "typical_lead_time": "Pawprint posts update notices two to three days before maintenance and event schedules in the version notice.",
           "timeline": [
             {
-              "state": "upcoming",
-              "start": "2026-11-12",
-              "end": "2026-11-12",
-              "date_display": "Nov 12, 2:00-7:00 a.m. (UTC-4)",
-              "title": "Nov 12 version update",
-              "detail": "Americas maintenance with 500 Glimmer; adds Aniimo Affinity (renaming, stronger Heal and Swoleshroom), two Crescent Bay journey quests and the Valiant Knight and Shadow Rose outfits.",
-              "paid": false,
-              "price": null,
-              "estimate": false,
-              "estimate_basis": null,
-              "link": "https://aniimo.com/newslist/detail/100298",
-              "image_url": null,
-              "image_reliable": false
-            },
-            {
               "state": "active",
               "start": "2026-10-29",
               "end": "2026-12-09",
-              "date_display": "Oct 29 - Dec 9",
+              "date_display": "Through Dec 9",
               "title": "Season 1 Part 2: Whisperwake Isles",
               "detail": "Four new regions, 51 Aniimo, Trailblazer II and III promotions and the Operation: Egg Heist PVP test; season stamps and the Hypnyto handbook close Dec 9 at 7:59 p.m. (UTC-4).",
               "paid": false,
@@ -907,7 +946,7 @@
               "estimate_basis": null,
               "link": "https://aniimo.com/newslist/detail/100145",
               "image_url": null,
-              "image_reliable": false
+              "image_reliable": true
             },
             {
               "state": "active",
@@ -915,20 +954,20 @@
               "end": "2026-12-09",
               "date_display": "Through Dec 9",
               "title": "Companion Handbook: Hypnyto",
-              "detail": "Free track pays a Hypnyto Egg; the Advanced edition adds a Perfect Prismana Hypnyto Egg and 680 Glimmer; weekly quests reset Mondays at 04:00.",
+              "detail": "Free track pays a Hypnyto Egg and a random Perfect Egg; the Advanced edition adds a Perfect Prismana Hypnyto Egg, Hypnyto Soul and 680 Glimmer; closes Dec 9 at 7:59 p.m. (UTC-4).",
               "paid": true,
               "price": null,
               "estimate": false,
               "estimate_basis": null,
               "link": "https://aniimo.com/newslist/detail/100244",
               "image_url": null,
-              "image_reliable": false
+              "image_reliable": true
             },
             {
               "state": "active",
               "start": "2026-10-29",
               "end": "2026-12-09",
-              "date_display": "Through Dec 9",
+              "date_display": "Through Dec 10, 3:59 a.m.",
               "title": "Night Parade (Halloween)",
               "detail": "Earn Halloween Candy from Daily Activity to light the Candy House for an avatar frame and Sparkling Crystal; ends Dec 10 at 3:59 a.m. (UTC-4).",
               "paid": false,
@@ -937,13 +976,13 @@
               "estimate_basis": null,
               "link": "https://aniimo.com/newslist/detail/100244",
               "image_url": null,
-              "image_reliable": false
+              "image_reliable": true
             },
             {
               "state": "active",
               "start": "2026-10-29",
               "end": "2026-12-09",
-              "date_display": "Through Dec 9",
+              "date_display": "Through Dec 10, 3:59 a.m.",
               "title": "Tidal Treasures login check-in",
               "detail": "14 cumulative login days pay a Sparkling Cube, Sparkling Crystal, Sparkling Egg and Aniipod Ultra; ends Dec 10 at 3:59 a.m. (UTC-4).",
               "paid": false,
@@ -952,7 +991,7 @@
               "estimate_basis": null,
               "link": "https://aniimo.com/newslist/detail/100244",
               "image_url": null,
-              "image_reliable": false
+              "image_reliable": true
             },
             {
               "state": "active",
@@ -960,20 +999,20 @@
               "end": "2026-12-06",
               "date_display": "Through Dec 6",
               "title": "Vein Abundance: Part 2 Prismana weeks",
-              "detail": "Royalby in Wildwater Gorge and Sea of Flowers through Nov 15, Jeburst Nov 16-22, Glameep Nov 23-29, then all four season Prismana Nov 30 - Dec 6 (server time).",
+              "detail": "Jeburst in Cloudreach Falls and Russet Highlands through Nov 22, Glameep in Crescent Bay and Echoback Landing Nov 23-29, then all four season Prismana Nov 30 - Dec 6 (UTC-4).",
               "paid": false,
               "price": null,
               "estimate": false,
               "estimate_basis": null,
               "link": "https://aniimo.com/newslist/detail/100244",
               "image_url": null,
-              "image_reliable": false
+              "image_reliable": true
             },
             {
-              "state": "upcoming",
+              "state": "active",
               "start": "2026-11-12",
               "end": "2026-11-27",
-              "date_display": "Nov 12-27",
+              "date_display": "Through Nov 27",
               "title": "Whirlbite limited-time reset",
               "detail": "Refund EXP items, Star Up, Capability Awakening and Capafruit on Whirlbite obtained before the balance change; window closes Nov 27 at 4:00 a.m. (UTC-4).",
               "paid": false,
@@ -982,52 +1021,52 @@
               "estimate_basis": null,
               "link": "https://aniimo.com/newslist/detail/100298",
               "image_url": null,
-              "image_reliable": false
+              "image_reliable": true
             },
             {
-              "state": "upcoming",
+              "state": "active",
               "start": "2026-11-12",
               "end": "2026-11-29",
-              "date_display": "Nov 12-29",
+              "date_display": "Through Nov 29",
               "title": "Prismana Snapshots",
-              "detail": "Photograph five Sparkling types of each phase's Prismana Aniimo (phases end Nov 16, Nov 23 and Nov 30 at 3:59 a.m. UTC-4); Dazzling or Shadow Sparkling adds a bonus once per phase.",
+              "detail": "Photograph five Sparkling types of each phase's Prismana Aniimo (phases end Nov 23 and Nov 30 at 3:59 a.m. UTC-4); a Dazzling or Shadow Sparkling shot adds a bonus once per phase.",
               "paid": false,
               "price": null,
               "estimate": false,
               "estimate_basis": null,
               "link": "https://aniimo.com/newslist/detail/100298",
               "image_url": null,
-              "image_reliable": false
+              "image_reliable": true
             },
             {
-              "state": "upcoming",
+              "state": "active",
               "start": "2026-11-12",
               "end": "2026-12-09",
-              "date_display": "Nov 12 - Dec 9",
+              "date_display": "Through Dec 9",
               "title": "Aniimo Dash racing",
-              "detail": "Solo Full Throttle all day and 8-player Speed Showdown 18:00-24:00 at level 40; Greenfield Shallows from the update, Gullcove Cliffs from Nov 19 at 10:00, Redrock Trail after the Nov 26 update.",
+              "detail": "Solo Full Throttle all day and 8-player Speed Showdown 18:00-24:00 at level 40; Greenfield Shallows is open, Gullcove Cliffs opens Nov 19 at 10:00 and Redrock Trail with the Nov 26 update; closes Dec 9 at 7:59 p.m. (UTC-4).",
               "paid": false,
               "price": null,
               "estimate": false,
               "estimate_basis": null,
               "link": "https://aniimo.com/newslist/detail/100298",
               "image_url": null,
-              "image_reliable": false
+              "image_reliable": true
             },
             {
               "state": "upcoming",
               "start": "2026-11-20",
               "end": "2026-12-09",
-              "date_display": "Nov 20 - Dec 9",
+              "date_display": "Nov 20 - Dec 10, 3:59 a.m.",
               "title": "Fantasy Resonance: Jaguaraun",
-              "detail": "Photo, skill and catch quests for the first Pathfinder co-created Aniimo pay its exclusive offering recipe; ends Dec 10 at 3:59 a.m. (UTC-4).",
+              "detail": "Photo, skill and catch quests for the first Pathfinder co-created Aniimo pay its exclusive offering recipe; Nov 20 at 4:00 a.m. to Dec 10 at 3:59 a.m. (UTC-4).",
               "paid": false,
               "price": null,
               "estimate": false,
               "estimate_basis": null,
               "link": "https://aniimo.com/newslist/detail/100244",
               "image_url": null,
-              "image_reliable": false
+              "image_reliable": true
             },
             {
               "state": "upcoming",
@@ -1042,16 +1081,16 @@
               "estimate_basis": null,
               "link": "https://aniimo.com/newslist/detail/100298",
               "image_url": null,
-              "image_reliable": false
+              "image_reliable": true
             }
           ],
           "weekly_rhythm": [
-            "Nov 12 maintenance: Americas 2:00-7:00 a.m. (UTC-4), 500 Glimmer for accounts registered before the update; the Nov 9 notice calls the racing event Aniimo Dash where the Oct 27 notice called it Aniimo Go!",
-            "Holo-Battle Interlink runs Thursday 04:00 to Monday 03:59 server time with three separately rated paths and manual star-reward claims; Operation: Egg Heist 3-team PVP runs daily 18:00-24:00 at level 50",
-            "Rotating events (UTC-4): Who's That Aniimo? and Idyll Ecological Investigation Nov 13-19 and Nov 27 - Dec 3; Glamour Star Nov 20-26 and Dec 4-10; Prismana Photo and Prismana Snapshots phases Nov 12-15, Nov 16-22 and Nov 23-29",
-            "Vein Abundance (UTC-4): Royalby Nov 9-15 (Wildwater Gorge / Sea of Flowers); Jeburst Nov 16-22 (Cloudreach Falls / Russet Highlands); Glameep Nov 23-29 (Crescent Bay / Echoback Landing); all four Nov 30 - Dec 6; first 3 weekend Nurtures in the region boost Nova-stage spawns",
+            "Rotating events (UTC-4): Who's That Aniimo? and Idyll Ecological Investigation Nov 13-19 and Nov 27 - Dec 3; Glamour Star Nov 20-26 and Dec 4-10; Prismana Photo and Prismana Snapshots phases Nov 16-22 and Nov 23-29",
+            "Vein Abundance (UTC-4): Jeburst Nov 16-22 (Cloudreach Falls / Russet Highlands); Glameep Nov 23-29 (Crescent Bay / Echoback Landing); Pouchwisp, Royalby, Jeburst and Glameep all appear Nov 30 - Dec 6; the first 3 weekend Nurtures in the region boost Nova-stage spawns",
+            "Holo-Battle Interlink runs Thursday 04:00 to Monday 03:59 server time with three separately rated paths and manual star-reward claims; Operation: Egg Heist 3-team PVP runs daily 18:00-24:00 at level 50; Aniimo Dash Speed Showdown runs 18:00-24:00",
             "Home season Magical Wonder Night runs through Dec 10 at 3:59 a.m. (UTC-4) with the Wonder Night Set and Batshadow Pumpkin RV skin; the Harvest Moon Set is out of the shop until a future rerun",
-            "Shop: Valiant Knight and Shadow Rose sets arrive in batches after Nov 12; Gorgeous Night Owl, Nightshadow Dash and the Mystic Night Encounter pumpkin head are in Shop - Recommended (prices not posted)"
+            "Shop: Valiant Knight and Shadow Rose sets arrive in batches since the Nov 12 update; Gorgeous Night Owl, Nightshadow Dash and the Mystic Night Encounter pumpkin head are in Shop - Recommended (prices not posted)",
+            "Steam patch notes: small updates Nov 5 and Nov 6 (DLSS Frame Generation fix) and the Nov 10 preview of the Nov 12 update; no notice for the Nov 26 update yet, and Pawprint usually posts two to three days ahead"
           ],
           "just_past_window": [
             "Dec 9 at 7:59 p.m. (UTC-4): Part 2, Irisalis, the Hypnyto handbook and Aniimo Dash close; Dec 10 at 3:59 a.m.: Night Parade, Tidal Treasures, Fantasy Resonance and the Home season end; Glamour Star's last phase runs Dec 4-10",
